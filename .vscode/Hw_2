@@ -1,0 +1,19 @@
+height = float(input("請輸入身高(cm)："))
+weight = float(input("請輸入體重(kg)："))
+
+bmi = weight / ((height / 100) ** 2)
+
+if bmi < 18.5:
+    level = "體重過輕"
+elif bmi < 24:
+    level = "正常範圍"
+elif bmi < 27:
+    level = "稍重"
+elif bmi < 30:
+    level = "輕度肥胖"
+elif bmi < 35:
+    level = "中度肥胖"
+else:
+    level = "重度肥胖"
+
+print(f"BMI 值為{bmi:.2f}，屬{level}")

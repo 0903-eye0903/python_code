@@ -12,3 +12,4 @@ elif(score>= 60):
     print("丙等")
 else:
     print("丁等")
+    
