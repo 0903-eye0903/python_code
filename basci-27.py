@@ -1,20 +1,9 @@
-def buy(*price):
+def sell(**price):
     print(price)
 
 
+sell(apple=10, ball=15, cat=25)
+data = {'arg3': 3, 'arg2': 'two'}
+sell(**data)
 
-######################################
-print("......1.........")
-buy(1,2,3,4)#形成tuple格式
-
-data =("bill",1,"tt")
-print(".....2......")
-buy(*data)#若格式tuple,則保持維度,格式仍維tuble
-print(".....3......")
-buy(data)#會多加一層tuple,傳入值當作元素
-
-list_data =['bill',1,'tt']
-print(".....4......")
-buy(*list_data)
-print(".....5......")
-buy(list_data)
+    #sell(data) #error
